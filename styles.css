@@ -553,3 +553,12 @@ html[lang="de"] .hero-headline { font-size: clamp(2.2rem, 4.3vw, 3.6rem); hyphen
   .runs-table th { padding-right: 10px; overflow-wrap: anywhere; }
   .runs-table td { padding-right: 8px; }
 }
+
+/* Headline stays on two lines on every laptop and desktop window */
+@media (min-width: 901px) and (min-height: 741px) {
+  .hero-content, html[lang="de"] .hero-content { grid-template-columns: minmax(0, 1fr) 330px; gap: 52px; }
+  .hero-headline { font-size: clamp(2.3rem, calc((100vw - 430px) / 12.2), 3.4rem); }
+}
+@media (min-width: 1100px) and (min-height: 741px) {
+  html[lang="de"] .hero-headline { font-size: 2.7rem; }
+}
