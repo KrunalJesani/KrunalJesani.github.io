@@ -66,3 +66,13 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     if (step === words.length) clearInterval(tour);
   }, 1300);
 }
+
+// Skills: picking a project lights up the skills used in it
+const picks = document.querySelectorAll('.skill-picker button');
+const skills = document.querySelectorAll('.skill-box li');
+picks.forEach(pick => ['mouseenter', 'focus', 'click'].forEach(type =>
+  pick.addEventListener(type, () => {
+    picks.forEach(p => p.setAttribute('aria-pressed', p === pick));
+    skills.forEach(s => s.classList.toggle('on', s.dataset.used.split(' ').includes(pick.dataset.project)));
+  })
+));

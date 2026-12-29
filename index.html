@@ -15,8 +15,9 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Krunal Jesani","url":"https://krunaljesani.com/","jobTitle":"AI/ML Engineer","image":"https://krunaljesani.com/assets/photo.jpeg","address":{"@type":"PostalAddress","addressLocality":"Würzburg","addressCountry":"DE"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Julius-Maximilians-Universität Würzburg"},{"@type":"CollegeOrUniversity","name":"Marwadi University"}],"knowsAbout":["Machine learning","Computer vision","Large language models","PyTorch","Python"],"sameAs":["https://www.linkedin.com/in/krunal-jesani","https://github.com/KrunalJesani"]}
   </script>
-  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="preload" href="assets/fonts/besley-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
 
@@ -25,12 +26,10 @@
     <div class="nav-container">
       <a href="#hero" class="nav-logo">KJ<span class="dot">.</span></a>
       <ul class="nav-links" id="nav-links">
-        <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#papers">Papers</a></li>
-        <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#education">Education</a></li>
+        <li><a href="#about">About &amp; skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu">
@@ -47,12 +46,12 @@
         <h1 class="hero-headline">I teach machines to describe what they see.</h1>
         <p class="hero-intro">
           I finished my M.Sc. in Computer Science in September 2025. In the university's Computer Vision Lab
-          I built a pipeline where language models write, test and repair image captioning models.
+          I built a pipeline where language models write, test and repair image
+          captioning models. I work mainly in Python and PyTorch.
         </p>
         <div class="hero-cta">
           <a href="#projects" class="btn btn-primary">See my thesis project</a>
           <a href="assets/Krunal_Jesani_CV.pdf" class="btn btn-outline" download>Download CV</a>
-          <a href="mailto:krunaljesani@gmail.com" class="hero-social" aria-label="Email"><svg class="icon-plain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></svg></a>
           <a href="https://www.linkedin.com/in/krunal-jesani" target="_blank" rel="noopener" class="hero-social" aria-label="LinkedIn"><svg aria-hidden="true" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
           <a href="https://github.com/KrunalJesani" target="_blank" rel="noopener" class="hero-social" aria-label="GitHub"><svg aria-hidden="true" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg></a>
         </div>
@@ -81,68 +80,25 @@
     </div>
   </section>
 
-  <!-- About -->
-  <section id="about">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2 class="section-title">About me</h2>
-      </div>
-      <div class="about-content reveal">
-        <p class="about-text">
-          I'm a Computer Science graduate (M.Sc.) from Julius-Maximilians-Universität Würzburg, specializing in
-          <strong>Generative AI</strong> and <strong>agentic LLM pipelines</strong>. My master's thesis involved
-          designing a closed-loop AI workflow where a local LLM autonomously generates, validates, repairs, and
-          benchmarks PyTorch-based neural architectures for image captioning, with automated validation and error repair.
-        </p>
-        <p class="about-text">
-          My other projects cover <strong>computer vision</strong> and <strong>NLP</strong>: evaluating vision-language models
-          across languages, generating synthetic data, OCR, and scoring image quality. I like experiments that
-          are logged well enough for someone else to repeat.
-        </p>
-        <div class="about-highlights">
-          <div class="highlight-card">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2" /> <path d="M7 11v4a2 2 0 0 0 2 2h4" /> <rect width="8" height="8" x="13" y="13" rx="2" /></svg>
-            <div>
-              <strong>Agentic AI</strong>
-              <p>LLM pipelines with automated validation and repair</p>
-            </div>
-          </div>
-          <div class="highlight-card">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> <circle cx="12" cy="12" r="1" /> <path d="M18.944 12.33a1 1 0 0 0 0-.66 7.5 7.5 0 0 0-13.888 0 1 1 0 0 0 0 .66 7.5 7.5 0 0 0 13.888 0" /></svg>
-            <div>
-              <strong>Computer Vision</strong>
-              <p>CNNs, image captioning, VQA, OCR</p>
-            </div>
-          </div>
-          <div class="highlight-card">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /> <path d="M6.453 15h11.094" /> <path d="M8.5 2h7" /></svg>
-            <div>
-              <strong>Research-Oriented</strong>
-              <p>Rigorous evaluation with BLEU, SRCC, PLCC</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Projects -->
   <section id="projects">
     <div class="container">
-      <div class="section-header reveal">
-        <h2 class="section-title">What I've built</h2>
-      </div>
+      <h2 class="section-title reveal">What I've built</h2>
       <div class="projects-grid">
-
-        <div class="project-card featured reveal">
-          <div class="project-badge">Master Thesis</div>
-          <h3 class="project-title">Agentic LLM Pipeline for Neural Architecture Generation</h3>
-          <p class="project-desc">
-            A local language model writes a PyTorch image captioning model. The pipeline checks the code, sends
+        <article class="project-card featured reveal">
+          <div>
+            <h3 class="project-title" id="thesis">Master's thesis: an LLM pipeline that designs image captioning models</h3>
+            <p class="project-desc">A local language model writes a PyTorch image captioning model. The pipeline checks the code, sends
             errors back for repair, then trains and scores it on MS COCO. I generated more than 350 model
             variants this way. Over half trained successfully, but none beat my hand-built ResNet + LSTM
-            baseline (BLEU-4 0.32).
+            baseline (BLEU-4 0.32).</p>
+            <p class="project-links">
+            <a href="https://arxiv.org/abs/2512.14706" target="_blank" rel="noopener">Read the paper</a>
+            <a href="https://github.com/ABrain-One/nn-gpt" target="_blank" rel="noopener">Pipeline code (nn-gpt)</a>
+            <a href="https://github.com/ABrain-One/nn-dataset" target="_blank" rel="noopener">Dataset code (nn-dataset)</a>
           </p>
+            <p class="project-meta">Python, PyTorch, Hugging Face, MS COCO<br />2025</p>
+          </div>
           <table class="runs-table">
             <caption>Which language model writes code that works? Each square is one test run; filled means the generated model ran.</caption>
             <tbody>
@@ -154,266 +110,126 @@
               <tr><th scope="row">DeepSeek-Coder-1.3B</th><td><span class="runs" aria-hidden="true"><i class="ok"></i><i></i><i></i></span></td><td class="runs-count">1 of 3</td></tr>
             </tbody>
           </table>
-          <p class="project-links">
-            <a href="https://arxiv.org/abs/2512.14706" target="_blank" rel="noopener">Read the paper</a>
-            <a href="https://github.com/ABrain-One/nn-gpt" target="_blank" rel="noopener">Pipeline code (nn-gpt)</a>
-            <a href="https://github.com/ABrain-One/nn-dataset" target="_blank" rel="noopener">Dataset code (nn-dataset)</a>
-          </p>
-          <div class="project-tags">
-            <span class="tag">PyTorch</span>
-            <span class="tag">Generative AI</span>
-            <span class="tag">LLM Pipelines</span>
-            <span class="tag">MS COCO</span>
-            <span class="tag">Python</span>
-          </div>
-          <div class="project-meta">2025</div>
-        </div>
-
-        <div class="project-card reveal">
-          <h3 class="project-title">Multilingual Vision-Language Evaluation</h3>
-          <p class="project-desc">
-            Multilingual synthetic graph and image generation pipeline to evaluate visual reasoning in
-            vision-language models across 10+ languages. Benchmarked Idefics and Pix2Struct on
-            multilingual VQA tasks with OCR-based pipelines.
-          </p>
-          <div class="project-tags">
-            <span class="tag">Python</span>
-            <span class="tag">OCR</span>
-            <span class="tag">VQA</span>
-            <span class="tag">Matplotlib</span>
-            <span class="tag">Hugging Face</span>
-          </div>
-          <div class="project-meta">Mar – Jul 2024</div>
-        </div>
-
-        <div class="project-card reveal">
-          <h3 class="project-title">Image Quality Assessment</h3>
-          <p class="project-desc">
-            Deep-learning-based image quality assessment workflow using the SQAD dataset. Applied 15+
-            data augmentation techniques to improve robustness, evaluated with SRCC and PLCC metrics.
-          </p>
-          <div class="project-tags">
-            <span class="tag">Deep Learning</span>
-            <span class="tag">PyTorch</span>
-            <span class="tag">SQAD</span>
-            <span class="tag">SRCC</span>
-            <span class="tag">PLCC</span>
-          </div>
-          <div class="project-meta">May – Oct 2023</div>
-        </div>
-
-        <div class="project-card reveal">
-          <h3 class="project-title">Multimodal VR Interaction System</h3>
-          <p class="project-desc">
-            VR-based multimodal interaction system integrating speech, gesture, and pointing inputs for
-            real-time 3D object manipulation in Unity on Oculus Quest 2. Includes probabilistic fusion
-            logic for valid/invalid command handling.
-          </p>
-          <div class="project-tags">
-            <span class="tag">Unity</span>
-            <span class="tag">Oculus Quest 2</span>
-            <span class="tag">C#</span>
-            <span class="tag">Speech Recognition</span>
-            <span class="tag">VR</span>
-          </div>
-          <div class="project-meta">Oct 2023 – Feb 2024</div>
-        </div>
-
+        </article>
+        <article class="project-card reveal">
+          <h3 class="project-title" id="vision-language">Multilingual vision-language evaluation</h3>
+          <p class="project-desc">Generated synthetic charts and images in 10+ languages, then tested how well Idefics and Pix2Struct answer questions about them.</p>
+          <p class="project-meta">Python, Hugging Face, OCR, VQA<br />Mar – Jul 2024</p>
+        </article>
+        <article class="project-card reveal">
+          <h3 class="project-title" id="image-quality">Image quality assessment</h3>
+          <p class="project-desc">Trained a deep learning model to score image quality on the SQAD dataset, using 15+ augmentation techniques and SRCC and PLCC metrics.</p>
+          <p class="project-meta">Python, PyTorch<br />May – Oct 2023</p>
+        </article>
+        <article class="project-card reveal">
+          <h3 class="project-title" id="vr">Multimodal VR interaction</h3>
+          <p class="project-desc">Combined speech, gesture and pointing so users can create, move and edit 3D objects in real time.</p>
+          <p class="project-meta">C#, Unity, Oculus Quest 2<br />Oct 2023 – Feb 2024</p>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- Papers -->
   <section id="papers">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2 class="section-title">Papers</h2>
-      </div>
-      <ul class="papers reveal">
-        <li>
-          <a class="paper-title" href="https://arxiv.org/abs/2512.14706" target="_blank" rel="noopener">LLM as a Neural Architect: Controlled Generation of Image Captioning Models Under Strict API Contracts</a>
-          <p><strong>Krunal Jesani</strong>, Dmitry Ignatov, Radu Timofte</p>
-          <p class="paper-venue">arXiv preprint, December 2025. First author.</p>
-        </li>
-        <li>
-          <a class="paper-title" href="https://arxiv.org/abs/2607.06839" target="_blank" rel="noopener">LEMUR 2: Unlocking Neural Network Diversity for AI</a>
-          <p>Tolgay Atinc Uzun, Waleed Khalid and others, including <strong>Krunal Jesani</strong></p>
-          <p class="paper-venue">arXiv preprint, July 2026. One of 20 authors.</p>
-        </li>
-      </ul>
+    <div class="container papers reveal">
+      <article class="paper-lead">
+        <h2 class="section-title">Research papers</h2>
+        <h3><a href="https://arxiv.org/abs/2512.14706" target="_blank" rel="noopener">LLM as a Neural Architect: Controlled Generation of Image Captioning Models Under Strict API Contracts</a></h3>
+        <p>Can a language model design a neural network that really runs? I had one write complete image captioning models under strict code rules. Over half of them trained successfully.</p>
+        <p class="paper-by"><strong>First author</strong>, with Dmitry Ignatov and Radu Timofte. arXiv preprint, December 2025.</p>
+        <a class="btn paper-btn" href="https://arxiv.org/abs/2512.14706" target="_blank" rel="noopener">Read the paper</a>
+      </article>
+      <article class="paper-second">
+        <h3><a href="https://arxiv.org/abs/2607.06839" target="_blank" rel="noopener">LEMUR 2: Unlocking Neural Network Diversity for AI</a></h3>
+        <p>An open dataset of over 14,000 neural network designs, including image captioning models.</p>
+        <p class="paper-by">Co-author, one of 20. arXiv preprint, July 2026.</p>
+      </article>
     </div>
   </section>
 
-  <!-- Skills -->
-  <section id="skills">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2 class="section-title">Technologies &amp; tools</h2>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-group reveal">
-          <h3 class="skill-group-title">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13h4" /> <path d="M12 18h6a2 2 0 0 1 2 2v1" /> <path d="M12 8h8" /> <path d="M12 9a4.17 4.17 0 0 1-3 4" /> <path d="M16 8V5a2 2 0 0 1 2-2" /> <path d="M6 18a4 4 0 0 1-2-7.465" /> <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /> <path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518" /> <circle cx="16" cy="13" r=".5" fill="currentColor" /> <circle cx="18" cy="3" r=".5" fill="currentColor" /> <circle cx="20" cy="21" r=".5" fill="currentColor" /> <circle cx="20" cy="8" r=".5" fill="currentColor" /></svg> AI / ML
-          </h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Generative AI</span>
-            <span class="skill-tag">Agentic AI</span>
-            <span class="skill-tag">LLM Pipelines</span>
-            <span class="skill-tag">Computer Vision</span>
-            <span class="skill-tag">NLP</span>
-            <span class="skill-tag">Deep Learning</span>
-            <span class="skill-tag">Machine Learning</span>
-            <span class="skill-tag">OCR</span>
-            <span class="skill-tag">Image Captioning</span>
-            <span class="skill-tag">Vision-Language Models</span>
-            <span class="skill-tag">CNNs</span>
-            <span class="skill-tag">LSTMs</span>
-            <span class="skill-tag">Transformers</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="skill-group-title">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 6 4 14" /> <path d="M12 6v14" /> <path d="M8 8v12" /> <path d="M4 4v16" /></svg> Libraries &amp; Frameworks
-          </h3>
-          <div class="skill-tags">
-            <span class="skill-tag primary">PyTorch</span>
-            <span class="skill-tag primary">NumPy</span>
-            <span class="skill-tag primary">Pandas</span>
-            <span class="skill-tag primary">Matplotlib</span>
-            <span class="skill-tag primary">scikit-learn</span>
-            <span class="skill-tag primary">OpenCV</span>
-            <span class="skill-tag primary">EasyOCR</span>
-            <span class="skill-tag primary">Hugging Face</span>
-            <span class="skill-tag primary">Unity</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="skill-group-title">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></svg> Programming
-          </h3>
-          <div class="skill-tags">
-            <span class="skill-tag accent">Python (4+ yrs)</span>
-            <span class="skill-tag accent">C / C++</span>
-            <span class="skill-tag accent">OOP</span>
-            <span class="skill-tag accent">Clean Code</span>
-            <span class="skill-tag accent">C# (Unity)</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="skill-group-title">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2" ry="2" /> <rect width="20" height="8" x="2" y="14" rx="2" ry="2" /> <line x1="6" x2="6.01" y1="6" y2="6" /> <line x1="6" x2="6.01" y1="18" y2="18" /></svg> Tools &amp; Infrastructure
-          </h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Git</span>
-            <span class="skill-tag">Linux</span>
-            <span class="skill-tag">Kubernetes</span>
-            <span class="skill-tag">VS Code</span>
-            <span class="skill-tag">Jupyter Notebook</span>
-            <span class="skill-tag">Data Pipelines</span>
-            <span class="skill-tag">MySQL</span>
-            <span class="skill-tag">PostgreSQL</span>
-            <span class="skill-tag">Oracle</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience -->
+  <!-- Experience and education -->
   <section id="experience">
-    <div class="container">
-      <div class="section-header reveal">
+    <div class="container background-grid">
+      <div class="reveal">
         <h2 class="section-title">Where I've worked</h2>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="timeline-role">Machine Learning Research Assistant</h3>
-                <p class="timeline-company">Julius-Maximilians-Universität Würzburg, Computer Vision Lab</p>
-              </div>
-              <div class="timeline-right">
-                <span class="timeline-date">Feb 2025 – Sep 2025</span>
-                <span class="timeline-location">Würzburg, Germany</span>
-              </div>
-            </div>
-            <ul class="timeline-bullets">
-              <li>Added image captioning to the LEMUR NN-Dataset AutoML framework: COCO data loader, BLEU metric and baseline models.</li>
-              <li>Built prompt-driven generation of captioning models from image classification code in NN-GPT.</li>
+        <ul class="entries">
+          <li>
+            <h3>Machine Learning Research Assistant</h3>
+            <p class="entry-meta">University of Würzburg, Computer Vision Lab<br />Feb 2025 – Sep 2025</p>
+            <ul class="entry-points">
+              <li>Added image captioning to the LEMUR NN-Dataset framework: COCO data loader, BLEU metric and baseline models.</li>
+              <li>Built prompt-driven generation of captioning models in NN-GPT.</li>
               <li>Contributed 93 commits to two public repositories, nn-dataset and nn-gpt.</li>
-              <li>Automated hyperparameter tuning with Optuna and logged training runs for comparison.</li>
+              <li>Automated hyperparameter tuning with Optuna.</li>
             </ul>
-          </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="timeline-role">Graduate Engineering Trainee</h3>
-                <p class="timeline-company">Alivefoto Incorporation</p>
-              </div>
-              <div class="timeline-right">
-                <span class="timeline-date">Jul 2021 – Jan 2022</span>
-                <span class="timeline-location">Rajkot, India</span>
-              </div>
-            </div>
-            <ul class="timeline-bullets">
-              <li>Supported software performance optimization and debugging for engineering and image-processing applications.</li>
-              <li>Filed and tracked 100+ upgrade, maintenance, and bug-fix reports to prioritize technical improvements.</li>
+          </li>
+          <li>
+            <h3>Graduate Engineering Trainee</h3>
+            <p class="entry-meta">Alivefoto Incorporation, Rajkot, India<br />Jul 2021 – Jan 2022</p>
+            <ul class="entry-points">
+              <li>Supported debugging and performance optimization of image-processing applications.</li>
+              <li>Tracked 100+ upgrade, maintenance and bug-fix reports.</li>
               <li>Contributed to front-end web development with HTML and CSS.</li>
-              <li>Collaborated with cross-functional teams to test features, validate outputs, and document technical issues.</li>
             </ul>
-          </div>
-        </div>
+          </li>
+        </ul>
+      </div>
+      <div class="reveal" id="education">
+        <h2 class="section-title">Academic background</h2>
+        <ul class="entries">
+          <li>
+            <h3>M.Sc. Computer Science</h3>
+            <p class="entry-meta">Julius-Maximilians-Universität Würzburg<br />Mar 2022 – Sep 2025</p>
+            <p class="entry-note">Computer vision, machine learning, NLP, advanced algorithms, information retrieval</p>
+          </li>
+          <li>
+            <h3>B.E. Computer Engineering</h3>
+            <p class="entry-meta">Marwadi University, Rajkot, India<br />May 2017 – Jun 2021</p>
+
+          </li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- Education -->
-  <section id="education">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2 class="section-title">Academic background</h2>
+  <!-- About and skills -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-story reveal">
+        <h2 class="section-title">About me</h2>
+        <p>Images keep turning up in my work. I studied computer engineering in Rajkot, India, and my first job was at Alivefoto, where I helped debug image-processing software.</p>
+        <p>In 2022 I moved to Würzburg for my master's. There I trained a model to score image quality, tested whether AI models can read charts in 10+ languages, and finally built models that put photos into words.</p>
+        <p>Many of the models in my thesis failed on small things, like tensor shapes that didn't match. That taught me to check early and log everything.</p>
+        <p>I speak English, Hindi and Gujarati, and I'm working on my German.</p>
       </div>
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="timeline-role">M.Sc. Computer Science</h3>
-                <p class="timeline-company">Julius-Maximilians-Universität Würzburg</p>
-              </div>
-              <div class="timeline-right">
-                <span class="timeline-date">Mar 2022 – Sep 2025</span>
-                <span class="timeline-location">Würzburg, Germany</span>
-              </div>
-            </div>
-            <p class="timeline-note">
-              <strong>Master Thesis:</strong> LLM pipeline for neural architecture generation with
-              automated validation and repair, for image captioning on MS COCO (NN-Dataset / NN-GPT workflow).
-            </p>
-            <p class="timeline-courses">
-              <strong>Coursework:</strong> Computer Vision · Machine Learning · NLP · Advanced Algorithms · Information Retrieval
-            </p>
+      <div class="reveal" id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skill-picker" role="group" aria-label="Highlight the skills used in a project">
+          <p>Pick a project to see what I used in it:</p>
+          <div>
+            <button type="button" data-project="thesis" aria-pressed="true">Thesis</button>
+            <button type="button" data-project="vision-language" aria-pressed="false">Vision-language</button>
+            <button type="button" data-project="image-quality" aria-pressed="false">Image quality</button>
+            <button type="button" data-project="vr" aria-pressed="false">VR system</button>
           </div>
         </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="timeline-role">B.E. Computer Engineering</h3>
-                <p class="timeline-company">Marwadi University</p>
-              </div>
-              <div class="timeline-right">
-                <span class="timeline-date">May 2017 – Jun 2021</span>
-                <span class="timeline-location">Rajkot, India</span>
-              </div>
-            </div>
+        <div class="skill-boxes">
+          <div class="skill-box">
+            <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13h4" /> <path d="M12 18h6a2 2 0 0 1 2 2v1" /> <path d="M12 8h8" /> <path d="M12 9a4.17 4.17 0 0 1-3 4" /> <path d="M16 8V5a2 2 0 0 1 2-2" /> <path d="M6 18a4 4 0 0 1-2-7.465" /> <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /> <path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518" /> <circle cx="16" cy="13" r=".5" fill="currentColor" /> <circle cx="18" cy="3" r=".5" fill="currentColor" /> <circle cx="20" cy="21" r=".5" fill="currentColor" /> <circle cx="20" cy="8" r=".5" fill="currentColor" /></svg> Machine learning</h3>
+            <ul><li class="on" data-used="thesis vision-language image-quality">Computer vision</li><li class="on" data-used="thesis vision-language image-quality">Model evaluation</li><li class="on" data-used="thesis vision-language">NLP</li><li class="on" data-used="thesis">LLM prompting</li><li class="on" data-used="thesis">Image captioning</li><li data-used="vision-language">Vision-language models</li><li data-used="vision-language">OCR</li><li data-used="image-quality">Data augmentation</li></ul>
+          </div>
+          <div class="skill-box">
+            <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 6 4 14" /> <path d="M12 6v14" /> <path d="M8 8v12" /> <path d="M4 4v16" /></svg> Libraries</h3>
+            <ul><li class="on" data-used="thesis image-quality">PyTorch</li><li class="on" data-used="thesis vision-language">Hugging Face</li><li class="on" data-used="thesis">Optuna</li><li data-used="vision-language">Matplotlib</li><li data-used="">NumPy</li><li data-used="">Pandas</li><li data-used="">scikit-learn</li><li data-used="">OpenCV</li></ul>
+          </div>
+          <div class="skill-box">
+            <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></svg> Programming</h3>
+            <ul><li class="on" data-used="thesis vision-language image-quality">Python</li><li data-used="vr">C#</li><li data-used="">SQL</li><li data-used="">C/C++</li></ul>
+          </div>
+          <div class="skill-box">
+            <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2" ry="2" /> <rect width="20" height="8" x="2" y="14" rx="2" ry="2" /> <line x1="6" x2="6.01" y1="6" y2="6" /> <line x1="6" x2="6.01" y1="18" y2="18" /></svg> Tools</h3>
+            <ul><li class="on" data-used="thesis">Git</li><li data-used="vr">Unity</li><li data-used="">Linux</li><li data-used="">MySQL</li><li data-used="">PostgreSQL</li><li data-used="">Jupyter</li></ul>
           </div>
         </div>
       </div>
@@ -422,34 +238,18 @@
 
   <!-- Contact -->
   <section id="contact">
-    <div class="container">
-      <div class="section-header reveal">
+    <div class="container contact-row reveal">
+      <div>
         <h2 class="section-title">Let's connect</h2>
+        <p class="contact-text">Hiring for an AI, data or software role in Germany? I'd be glad to hear from you.</p>
       </div>
-      <div class="contact-content reveal">
-        <p class="contact-text">
-          I'm currently open to new opportunities in AI/ML engineering.
-          Whether you have a role, a project idea, or just want to talk AI — reach out.
-        </p>
-        <a href="mailto:krunaljesani@gmail.com" class="contact-email">
-          krunaljesani@gmail.com
-          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-        <div class="contact-links">
-          <a href="assets/Krunal_Jesani_CV.pdf" class="contact-link" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3" /> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /></svg> Download CV</a>
-          <a href="https://www.linkedin.com/in/krunal-jesani" target="_blank" rel="noopener" class="contact-link">
-            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            LinkedIn
-          </a>
-          <a href="https://github.com/KrunalJesani" target="_blank" rel="noopener" class="contact-link">
-            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-            GitHub
-          </a>
-          <a href="tel:+4915752497474" class="contact-link">
+      <div class="contact-links">
+        <a href="mailto:krunaljesani@gmail.com" class="btn btn-primary">krunaljesani@gmail.com</a>
+        <a href="tel:+4915752497474" class="contact-link">
             <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.72A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.29 6.29l1.42-1.41a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15.29v1.63z"/></svg>
             +49 1575 2497474
           </a>
-        </div>
+        <a href="assets/Krunal_Jesani_CV.pdf" class="contact-link" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3" /> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /></svg> Download CV</a>
       </div>
     </div>
   </section>
@@ -461,6 +261,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>
