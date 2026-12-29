@@ -6,6 +6,9 @@
   <title>Krunal Jesani | AI/ML Engineer in Würzburg, Germany</title>
   <meta name="description" content="Krunal Jesani, M.Sc. Computer Science (University of Würzburg). Machine learning, computer vision and LLM projects in Python and PyTorch. Looking for an AI/ML role in Germany." />
   <link rel="canonical" href="https://krunaljesani.com/" />
+  <link rel="alternate" hreflang="en" href="https://krunaljesani.com/" />
+  <link rel="alternate" hreflang="de" href="https://krunaljesani.com/de/" />
+  <link rel="alternate" hreflang="x-default" href="https://krunaljesani.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://krunaljesani.com/" />
   <meta property="og:title" content="Krunal Jesani, AI/ML engineer in Würzburg" />
@@ -17,14 +20,14 @@
   </script>
   <link rel="preload" href="assets/fonts/besley-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
 
   <!-- Navigation -->
   <nav id="navbar">
     <div class="nav-container">
-      <a href="#hero" class="nav-logo">KJ<span class="dot">.</span></a>
+      <a href="#hero" class="nav-logo" aria-label="Krunal Jesani, back to top">Krunal Jesani<span class="dot">.</span></a>
       <ul class="nav-links" id="nav-links">
         <li><a href="#projects">Projects</a></li>
         <li><a href="#papers">Papers</a></li>
@@ -32,6 +35,10 @@
         <li><a href="#about">About &amp; skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <span aria-current="true">EN</span>
+        <a href="de/" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
+      </div>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu">
         <span></span><span></span><span></span>
       </button>
@@ -42,7 +49,7 @@
   <section id="hero">
     <div class="container hero-content">
       <div class="hero-text">
-        <p class="hero-who">Krunal Jesani, AI/ML engineer in Würzburg</p>
+        <p class="hero-who"><span class="hero-name">Krunal Jesani</span> <span>AI/ML engineer in Würzburg</span></p>
         <h1 class="hero-headline">I teach machines to describe what they see.</h1>
         <p class="hero-intro">
           I finished my M.Sc. in Computer Science in September 2025. In the university's Computer Vision Lab
@@ -58,7 +65,8 @@
         <dl class="hero-facts">
           <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></svg><dt>Looking for</dt><dd>Full-time AI, data or software role in Germany</dd></div>
           <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /> <rect width="20" height="14" x="2" y="6" rx="2" /></svg><dt>Latest AI role</dt><dd>ML Research Assistant, University of Würzburg</dd></div>
-          <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg><dt>Research paper</dt><dd><a href="https://arxiv.org/abs/2512.14706" target="_blank" rel="noopener">First author, arXiv 2025</a></dd></div>
+          <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg><dt>Research paper</dt><dd><a href="#papers">First author, arXiv 2025</a></dd></div>
+          <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6" /> <path d="m4 14 6-6 2-3" /> <path d="M2 5h12" /> <path d="M7 2h1" /> <path d="m22 22-5-10-5 10" /> <path d="M14 18h6" /></svg><dt>Languages</dt><dd>English C1, German B1 (conversational), Hindi, Gujarati</dd></div>
         </dl>
       </div>
       <figure class="hero-figure" id="captioned">
@@ -93,7 +101,6 @@
             variants this way. Over half trained successfully, but none beat my hand-built ResNet + LSTM
             baseline (BLEU-4 0.32).</p>
             <p class="project-links">
-            <a href="https://arxiv.org/abs/2512.14706" target="_blank" rel="noopener">Read the paper</a>
             <a href="https://github.com/ABrain-One/nn-gpt" target="_blank" rel="noopener">Pipeline code (nn-gpt)</a>
             <a href="https://github.com/ABrain-One/nn-dataset" target="_blank" rel="noopener">Dataset code (nn-dataset)</a>
           </p>
@@ -135,15 +142,16 @@
     <div class="container papers reveal">
       <article class="paper-lead">
         <h2 class="section-title">Research papers</h2>
-        <h3><a href="https://arxiv.org/abs/2512.14706" target="_blank" rel="noopener">LLM as a Neural Architect: Controlled Generation of Image Captioning Models Under Strict API Contracts</a></h3>
+        <h3>LLM as a Neural Architect: Controlled Generation of Image Captioning Models Under Strict API Contracts</h3>
         <p>Can a language model design a neural network that really runs? I had one write complete image captioning models under strict code rules. Over half of them trained successfully.</p>
         <p class="paper-by"><strong>First author</strong>, with Dmitry Ignatov and Radu Timofte. arXiv preprint, December 2025.</p>
-        <a class="btn paper-btn" href="https://arxiv.org/abs/2512.14706" target="_blank" rel="noopener">Read the paper</a>
+        <a class="btn paper-btn" href="https://arxiv.org/abs/2512.14706" target="_blank" rel="noopener" aria-label="Read the paper: LLM as a Neural Architect">Read the paper</a>
       </article>
       <article class="paper-second">
-        <h3><a href="https://arxiv.org/abs/2607.06839" target="_blank" rel="noopener">LEMUR 2: Unlocking Neural Network Diversity for AI</a></h3>
+        <h3>LEMUR 2: Unlocking Neural Network Diversity for AI</h3>
         <p>An open dataset of over 14,000 neural network designs, including image captioning models.</p>
         <p class="paper-by">Co-author, one of 20. arXiv preprint, July 2026.</p>
+        <a class="btn paper-btn paper-btn-second" href="https://arxiv.org/abs/2607.06839" target="_blank" rel="noopener" aria-label="Read the paper: LEMUR 2">Read the paper</a>
       </article>
     </div>
   </section>
@@ -201,7 +209,7 @@
         <p>Images keep turning up in my work. I studied computer engineering in Rajkot, India, and my first job was at Alivefoto, where I helped debug image-processing software.</p>
         <p>In 2022 I moved to Würzburg for my master's. There I trained a model to score image quality, tested whether AI models can read charts in 10+ languages, and finally built models that put photos into words.</p>
         <p>Many of the models in my thesis failed on small things, like tensor shapes that didn't match. That taught me to check early and log everything.</p>
-        <p>I speak English, Hindi and Gujarati, and I'm working on my German.</p>
+        <p>I speak English, Hindi and Gujarati, and conversational German (B1).</p>
       </div>
       <div class="reveal" id="skills">
         <h2 class="section-title">Skills</h2>
@@ -261,6 +269,12 @@
     </div>
   </footer>
 
-  <script src="script.js?v=4"></script>
+  <aside class="lang-offer" id="lang-offer" lang="de" hidden>
+    <p>Diese Seite gibt es auch auf Deutsch.</p>
+    <a href="de/" class="btn btn-primary">Auf Deutsch lesen</a>
+    <button type="button" aria-label="Hinweis schließen">×</button>
+  </aside>
+
+  <script src="script.js?v=5"></script>
 </body>
 </html>

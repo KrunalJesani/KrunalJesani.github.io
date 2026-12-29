@@ -76,3 +76,27 @@ picks.forEach(pick => ['mouseenter', 'focus', 'click'].forEach(type =>
     skills.forEach(s => s.classList.toggle('on', s.dataset.used.split(' ').includes(pick.dataset.project)));
   })
 ));
+
+// Offer the German page once to visitors whose browser is set to German
+const offer = document.getElementById('lang-offer');
+if (offer) {
+  let seen = false;
+  try { seen = localStorage.getItem('lang-offer') === 'closed'; } catch (e) {}
+  if (!seen && (navigator.language || '').toLowerCase().startsWith('de')) offer.hidden = false;
+  const close = () => {
+    offer.hidden = true;
+    try { localStorage.setItem('lang-offer', 'closed'); } catch (e) {}
+  };
+  offer.querySelector('button').addEventListener('click', close);
+  offer.querySelector('a').addEventListener('click', close);
+}
+
+// The menu shows the name only after the big one in the hero has scrolled away
+(function () {
+  const name = document.querySelector('.hero-name');
+  const logo = document.querySelector('.nav-logo');
+  if (!name || !logo || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (entries) {
+    logo.classList.toggle('name-gone', !entries[entries.length - 1].isIntersecting);
+  }, { rootMargin: '-64px 0px 0px 0px' }).observe(name);
+})();
