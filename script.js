@@ -43,3 +43,26 @@ const observerReveal = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 
 reveals.forEach(el => observerReveal.observe(el));
+
+// Hero: each highlighted caption word points at a region of the portrait
+const captioned = document.getElementById('captioned');
+const words = [...captioned.querySelectorAll('[data-target]')];
+const showRegion = (name) => {
+  words.forEach(w => w.classList.toggle('on', w.dataset.target === name));
+  captioned.querySelectorAll('.region').forEach(r => r.classList.toggle('on', r.dataset.region === name));
+};
+let tour;
+words.forEach(w => ['mouseenter', 'focus', 'click'].forEach(type =>
+  w.addEventListener(type, () => { clearInterval(tour); showRegion(w.dataset.target); })
+));
+
+// Play through the words once on load, then rest on the first
+showRegion(words[0].dataset.target);
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  let step = 0;
+  tour = setInterval(() => {
+    step += 1;
+    showRegion(words[step % words.length].dataset.target);
+    if (step === words.length) clearInterval(tour);
+  }, 1300);
+}

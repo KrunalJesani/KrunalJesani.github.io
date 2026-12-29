@@ -3,12 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Krunal Jesani — AI/ML Engineer</title>
-  <meta name="description" content="AI/ML Engineer specializing in Generative AI, Computer Vision, and LLM Pipelines. M.Sc. Computer Science, Würzburg, Germany." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <title>Krunal Jesani | AI/ML Engineer in Würzburg, Germany</title>
+  <meta name="description" content="Krunal Jesani, M.Sc. Computer Science (University of Würzburg). Machine learning, computer vision and LLM projects in Python and PyTorch. Looking for an AI/ML role in Germany." />
+  <link rel="canonical" href="https://krunaljesani.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://krunaljesani.com/" />
+  <meta property="og:title" content="Krunal Jesani, AI/ML engineer in Würzburg" />
+  <meta property="og:description" content="Computer vision and LLM projects in Python and PyTorch, with papers, code and CV." />
+  <meta property="og:image" content="https://krunaljesani.com/assets/preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Krunal Jesani","url":"https://krunaljesani.com/","jobTitle":"AI/ML Engineer","image":"https://krunaljesani.com/assets/photo.jpeg","address":{"@type":"PostalAddress","addressLocality":"Würzburg","addressCountry":"DE"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Julius-Maximilians-Universität Würzburg"},{"@type":"CollegeOrUniversity","name":"Marwadi University"}],"knowsAbout":["Machine learning","Computer vision","Large language models","PyTorch","Python"],"sameAs":["https://www.linkedin.com/in/krunal-jesani","https://github.com/KrunalJesani"]}
+  </script>
+  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
 
@@ -19,6 +27,7 @@
       <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#papers">Papers</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#education">Education</a></li>
@@ -32,59 +41,43 @@
 
   <!-- Hero -->
   <section id="hero">
-    <div class="hero-bg">
-      <div class="hero-grid"></div>
-      <div class="hero-glow glow-1"></div>
-      <div class="hero-glow glow-2"></div>
-    </div>
     <div class="container hero-content">
       <div class="hero-text">
-        <div class="hero-badge animate-in">
-          <span class="badge-dot"></span>
-          Available for opportunities
-        </div>
-        <h1 class="hero-name animate-in delay-1">
-          Krunal<br /><span class="gradient-text">Jesani</span>
-        </h1>
-        <p class="hero-title animate-in delay-2">AI / ML Engineer</p>
-        <p class="hero-subtitle animate-in delay-3">
-          Generative AI &nbsp;·&nbsp; Computer Vision &nbsp;·&nbsp; LLM Pipelines &nbsp;·&nbsp; NLP
+        <p class="hero-who">Krunal Jesani, AI/ML engineer in Würzburg</p>
+        <h1 class="hero-headline">I teach machines to describe what they see.</h1>
+        <p class="hero-intro">
+          I finished my M.Sc. in Computer Science in September 2025. In the university's Computer Vision Lab
+          I built a pipeline where language models write, test and repair image captioning models.
         </p>
-        <p class="hero-location animate-in delay-4">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Würzburg, Germany
-        </p>
-        <div class="hero-stats animate-in delay-5">
-          <div class="stat">
-            <span class="stat-num">4+</span>
-            <span class="stat-label">Years Python</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat">
-            <span class="stat-num">M.Sc.</span>
-            <span class="stat-label">Computer Science</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat">
-            <span class="stat-num">4</span>
-            <span class="stat-label">AI Projects</span>
-          </div>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">See my thesis project</a>
+          <a href="assets/Krunal_Jesani_CV.pdf" class="btn btn-outline" download>Download CV</a>
+          <a href="mailto:krunaljesani@gmail.com" class="hero-social" aria-label="Email"><svg class="icon-plain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></svg></a>
+          <a href="https://www.linkedin.com/in/krunal-jesani" target="_blank" rel="noopener" class="hero-social" aria-label="LinkedIn"><svg aria-hidden="true" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          <a href="https://github.com/KrunalJesani" target="_blank" rel="noopener" class="hero-social" aria-label="GitHub"><svg aria-hidden="true" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg></a>
         </div>
-        <div class="hero-cta animate-in delay-6">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="#contact" class="btn btn-outline">Get in Touch</a>
-        </div>
+        <dl class="hero-facts">
+          <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></svg><dt>Looking for</dt><dd>Full-time AI, data or software role in Germany</dd></div>
+          <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /> <rect width="20" height="14" x="2" y="6" rx="2" /></svg><dt>Latest AI role</dt><dd>ML Research Assistant, University of Würzburg</dd></div>
+          <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg><dt>Research paper</dt><dd><a href="https://arxiv.org/abs/2512.14706" target="_blank" rel="noopener">First author, arXiv 2025</a></dd></div>
+        </dl>
       </div>
-      <div class="hero-photo animate-in delay-3">
-        <div class="photo-ring">
-          <img src="assets/photo.jpeg" alt="Krunal Jesani" class="profile-photo" />
+      <figure class="hero-figure" id="captioned">
+        <div class="hero-image">
+          <img src="assets/photo.jpeg" width="896" height="1195" alt="Portrait of Krunal Jesani" />
+          <span class="region" data-region="graduate"></span>
+          <span class="region" data-region="suit"></span>
+          <span class="region" data-region="smile"></span>
+          <span class="region" data-region="eyes"></span>
         </div>
-        <div class="photo-blob"></div>
-      </div>
-    </div>
-    <div class="scroll-indicator animate-in delay-6">
-      <span>Scroll</span>
-      <div class="scroll-line"></div>
+        <figcaption>
+          <p class="caption">A <button type="button" data-target="graduate">computer science graduate</button>
+            in a <button type="button" data-target="suit">dark suit</button>,
+            <button type="button" data-target="smile">smiling</button> and
+            <button type="button" data-target="eyes">looking</button> for his first full-time AI role.</p>
+          <p class="caption-note">My thesis was about models that caption photos. I wrote this one myself.</p>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
@@ -92,38 +85,37 @@
   <section id="about">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-tag">01 / About</span>
-        <h2 class="section-title">Building AI systems<br />that actually work</h2>
+        <h2 class="section-title">About me</h2>
       </div>
       <div class="about-content reveal">
         <p class="about-text">
           I'm a Computer Science graduate (M.Sc.) from Julius-Maximilians-Universität Würzburg, specializing in
           <strong>Generative AI</strong> and <strong>agentic LLM pipelines</strong>. My master's thesis involved
           designing a closed-loop AI workflow where a local LLM autonomously generates, validates, repairs, and
-          benchmarks PyTorch-based neural architectures for image captioning — no manual intervention needed.
+          benchmarks PyTorch-based neural architectures for image captioning, with automated validation and error repair.
         </p>
         <p class="about-text">
-          I have strong expertise in <strong>Computer Vision</strong> and <strong>NLP</strong>, with hands-on
-          experience in Vision-Language Models, synthetic data generation, OCR, and multi-model evaluation.
-          I care about building systems that are reproducible, scalable, and actually deployable — not just demos.
+          My other projects cover <strong>computer vision</strong> and <strong>NLP</strong>: evaluating vision-language models
+          across languages, generating synthetic data, OCR, and scoring image quality. I like experiments that
+          are logged well enough for someone else to repeat.
         </p>
         <div class="about-highlights">
           <div class="highlight-card">
-            <div class="highlight-icon">🤖</div>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2" /> <path d="M7 11v4a2 2 0 0 0 2 2h4" /> <rect width="8" height="8" x="13" y="13" rx="2" /></svg>
             <div>
               <strong>Agentic AI</strong>
-              <p>Autonomous LLM pipelines with self-repair loops</p>
+              <p>LLM pipelines with automated validation and repair</p>
             </div>
           </div>
           <div class="highlight-card">
-            <div class="highlight-icon">👁️</div>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> <circle cx="12" cy="12" r="1" /> <path d="M18.944 12.33a1 1 0 0 0 0-.66 7.5 7.5 0 0 0-13.888 0 1 1 0 0 0 0 .66 7.5 7.5 0 0 0 13.888 0" /></svg>
             <div>
               <strong>Computer Vision</strong>
               <p>CNNs, image captioning, VQA, OCR</p>
             </div>
           </div>
           <div class="highlight-card">
-            <div class="highlight-icon">🔬</div>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /> <path d="M6.453 15h11.094" /> <path d="M8.5 2h7" /></svg>
             <div>
               <strong>Research-Oriented</strong>
               <p>Rigorous evaluation with BLEU, SRCC, PLCC</p>
@@ -138,7 +130,6 @@
   <section id="projects">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-tag">02 / Projects</span>
         <h2 class="section-title">What I've built</h2>
       </div>
       <div class="projects-grid">
@@ -147,16 +138,27 @@
           <div class="project-badge">Master Thesis</div>
           <h3 class="project-title">Agentic LLM Pipeline for Neural Architecture Generation</h3>
           <p class="project-desc">
-            End-to-end agentic AI pipeline where a local LLM autonomously generates, validates, repairs, and
-            benchmarks PyTorch-based image captioning architectures on MS COCO. A fully closed-loop generative
-            AI workflow — LLM code generation → syntax validation → tensor checking → training repair → BLEU evaluation.
+            A local language model writes a PyTorch image captioning model. The pipeline checks the code, sends
+            errors back for repair, then trains and scores it on MS COCO. I generated more than 350 model
+            variants this way. Over half trained successfully, but none beat my hand-built ResNet + LSTM
+            baseline (BLEU-4 0.32).
           </p>
-          <div class="project-highlights">
-            <span>✓ CNN + LSTM/Transformer decoders</span>
-            <span>✓ Teacher forcing</span>
-            <span>✓ BLEU benchmarking</span>
-            <span>✓ Zero manual intervention</span>
-          </div>
+          <table class="runs-table">
+            <caption>Which language model writes code that works? Each square is one test run; filled means the generated model ran.</caption>
+            <tbody>
+              <tr><th scope="row">DeepSeek-R1-0528-Qwen3-8B</th><td><span class="runs" aria-hidden="true"><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i></i></span></td><td class="runs-count">5 of 6</td></tr>
+              <tr><th scope="row">Qwen2.5-Coder-7B</th><td><span class="runs" aria-hidden="true"><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i></i><i></i></span></td><td class="runs-count">4 of 6</td></tr>
+              <tr><th scope="row">R1-Distill-Qwen-7B</th><td><span class="runs" aria-hidden="true"><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i></i><i></i></span></td><td class="runs-count">4 of 6</td></tr>
+              <tr><th scope="row">OlympicCoder-7B</th><td><span class="runs" aria-hidden="true"><i class="ok"></i><i class="ok"></i><i class="ok"></i><i></i><i></i><i></i></span></td><td class="runs-count">3 of 6</td></tr>
+              <tr><th scope="row">DeepSeek-Coder-7B</th><td><span class="runs" aria-hidden="true"><i class="ok"></i><i></i><i></i></span></td><td class="runs-count">1 of 3</td></tr>
+              <tr><th scope="row">DeepSeek-Coder-1.3B</th><td><span class="runs" aria-hidden="true"><i class="ok"></i><i></i><i></i></span></td><td class="runs-count">1 of 3</td></tr>
+            </tbody>
+          </table>
+          <p class="project-links">
+            <a href="https://arxiv.org/abs/2512.14706" target="_blank" rel="noopener">Read the paper</a>
+            <a href="https://github.com/ABrain-One/nn-gpt" target="_blank" rel="noopener">Pipeline code (nn-gpt)</a>
+            <a href="https://github.com/ABrain-One/nn-dataset" target="_blank" rel="noopener">Dataset code (nn-dataset)</a>
+          </p>
           <div class="project-tags">
             <span class="tag">PyTorch</span>
             <span class="tag">Generative AI</span>
@@ -164,7 +166,7 @@
             <span class="tag">MS COCO</span>
             <span class="tag">Python</span>
           </div>
-          <div class="project-meta">2022 – 2025</div>
+          <div class="project-meta">2025</div>
         </div>
 
         <div class="project-card reveal">
@@ -221,17 +223,37 @@
     </div>
   </section>
 
+  <!-- Papers -->
+  <section id="papers">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Papers</h2>
+      </div>
+      <ul class="papers reveal">
+        <li>
+          <a class="paper-title" href="https://arxiv.org/abs/2512.14706" target="_blank" rel="noopener">LLM as a Neural Architect: Controlled Generation of Image Captioning Models Under Strict API Contracts</a>
+          <p><strong>Krunal Jesani</strong>, Dmitry Ignatov, Radu Timofte</p>
+          <p class="paper-venue">arXiv preprint, December 2025. First author.</p>
+        </li>
+        <li>
+          <a class="paper-title" href="https://arxiv.org/abs/2607.06839" target="_blank" rel="noopener">LEMUR 2: Unlocking Neural Network Diversity for AI</a>
+          <p>Tolgay Atinc Uzun, Waleed Khalid and others, including <strong>Krunal Jesani</strong></p>
+          <p class="paper-venue">arXiv preprint, July 2026. One of 20 authors.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <!-- Skills -->
   <section id="skills">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-tag">03 / Skills</span>
         <h2 class="section-title">Technologies &amp; tools</h2>
       </div>
       <div class="skills-grid">
         <div class="skill-group reveal">
           <h3 class="skill-group-title">
-            <span class="skill-icon">🧠</span> AI / ML
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13h4" /> <path d="M12 18h6a2 2 0 0 1 2 2v1" /> <path d="M12 8h8" /> <path d="M12 9a4.17 4.17 0 0 1-3 4" /> <path d="M16 8V5a2 2 0 0 1 2-2" /> <path d="M6 18a4 4 0 0 1-2-7.465" /> <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /> <path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518" /> <circle cx="16" cy="13" r=".5" fill="currentColor" /> <circle cx="18" cy="3" r=".5" fill="currentColor" /> <circle cx="20" cy="21" r=".5" fill="currentColor" /> <circle cx="20" cy="8" r=".5" fill="currentColor" /></svg> AI / ML
           </h3>
           <div class="skill-tags">
             <span class="skill-tag">Generative AI</span>
@@ -251,7 +273,7 @@
         </div>
         <div class="skill-group reveal">
           <h3 class="skill-group-title">
-            <span class="skill-icon">📦</span> Libraries &amp; Frameworks
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 6 4 14" /> <path d="M12 6v14" /> <path d="M8 8v12" /> <path d="M4 4v16" /></svg> Libraries &amp; Frameworks
           </h3>
           <div class="skill-tags">
             <span class="skill-tag primary">PyTorch</span>
@@ -267,7 +289,7 @@
         </div>
         <div class="skill-group reveal">
           <h3 class="skill-group-title">
-            <span class="skill-icon">💻</span> Programming
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></svg> Programming
           </h3>
           <div class="skill-tags">
             <span class="skill-tag accent">Python (4+ yrs)</span>
@@ -279,7 +301,7 @@
         </div>
         <div class="skill-group reveal">
           <h3 class="skill-group-title">
-            <span class="skill-icon">🛠️</span> Tools &amp; Infrastructure
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2" ry="2" /> <rect width="20" height="8" x="2" y="14" rx="2" ry="2" /> <line x1="6" x2="6.01" y1="6" y2="6" /> <line x1="6" x2="6.01" y1="18" y2="18" /></svg> Tools &amp; Infrastructure
           </h3>
           <div class="skill-tags">
             <span class="skill-tag">Git</span>
@@ -301,10 +323,30 @@
   <section id="experience">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-tag">04 / Experience</span>
         <h2 class="section-title">Where I've worked</h2>
       </div>
       <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Machine Learning Research Assistant</h3>
+                <p class="timeline-company">Julius-Maximilians-Universität Würzburg, Computer Vision Lab</p>
+              </div>
+              <div class="timeline-right">
+                <span class="timeline-date">Feb 2025 – Sep 2025</span>
+                <span class="timeline-location">Würzburg, Germany</span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Added image captioning to the LEMUR NN-Dataset AutoML framework: COCO data loader, BLEU metric and baseline models.</li>
+              <li>Built prompt-driven generation of captioning models from image classification code in NN-GPT.</li>
+              <li>Contributed 93 commits to two public repositories, nn-dataset and nn-gpt.</li>
+              <li>Automated hyperparameter tuning with Optuna and logged training runs for comparison.</li>
+            </ul>
+          </div>
+        </div>
         <div class="timeline-item reveal">
           <div class="timeline-marker"></div>
           <div class="timeline-content">
@@ -321,8 +363,8 @@
             <ul class="timeline-bullets">
               <li>Supported software performance optimization and debugging for engineering and image-processing applications.</li>
               <li>Filed and tracked 100+ upgrade, maintenance, and bug-fix reports to prioritize technical improvements.</li>
-              <li>Developed scalable image-processing and data-processing workflows for automation-oriented tasks.</li>
-              <li>Collaborated with cross-functional teams to test features, document issues, and support AI-assisted workflows.</li>
+              <li>Contributed to front-end web development with HTML and CSS.</li>
+              <li>Collaborated with cross-functional teams to test features, validate outputs, and document technical issues.</li>
             </ul>
           </div>
         </div>
@@ -334,7 +376,6 @@
   <section id="education">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-tag">05 / Education</span>
         <h2 class="section-title">Academic background</h2>
       </div>
       <div class="timeline">
@@ -352,8 +393,8 @@
               </div>
             </div>
             <p class="timeline-note">
-              <strong>Master Thesis:</strong> Agentic LLM pipeline for autonomous neural architecture generation,
-              automated validation, and self-repair for image captioning on MS COCO (NN-Dataset / NN-GPT workflow).
+              <strong>Master Thesis:</strong> LLM pipeline for neural architecture generation with
+              automated validation and repair, for image captioning on MS COCO (NN-Dataset / NN-GPT workflow).
             </p>
             <p class="timeline-courses">
               <strong>Coursework:</strong> Computer Vision · Machine Learning · NLP · Advanced Algorithms · Information Retrieval
@@ -383,7 +424,6 @@
   <section id="contact">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-tag">06 / Contact</span>
         <h2 class="section-title">Let's connect</h2>
       </div>
       <div class="contact-content reveal">
@@ -396,6 +436,7 @@
           <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
         <div class="contact-links">
+          <a href="assets/Krunal_Jesani_CV.pdf" class="contact-link" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3" /> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /></svg> Download CV</a>
           <a href="https://www.linkedin.com/in/krunal-jesani" target="_blank" rel="noopener" class="contact-link">
             <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
             LinkedIn
@@ -416,11 +457,10 @@
   <!-- Footer -->
   <footer>
     <div class="container">
-      <p>Krunal Jesani &nbsp;·&nbsp; Würzburg, Germany &nbsp;·&nbsp; 2025</p>
-      <p class="footer-sub">Built from scratch — no templates.</p>
+      <p>Krunal Jesani &nbsp;·&nbsp; Würzburg, Germany</p>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
